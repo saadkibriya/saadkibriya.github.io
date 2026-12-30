@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md Golam Kibriya</title>
+  <meta name="description" content="Engineer. Researcher. Storyteller. — Md Golam Kibriya" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body><div style="position:sticky;top:0;z-index:9999;background:#7c2d12;color:#fff;padding:10px 16px;font:14px system-ui;text-align:center">Archived April 2026 — outdated content, kept for reference. <a href="/" style="color:#fff;text-decoration:underline">Go to current homepage</a></div>
+
+  <!-- DUAL PILL NAVBAR -->
+  <div class="dual-navbar" id="dualNavbar">
+    <div class="nav-pill nav-pill-left" id="navAvatar">
+      <img src="/assets/hero.webp" alt="MK" class="nav-avatar" />
+      <span class="nav-name">Kibriya</span>
+    </div>
+    <div class="nav-pill nav-pill-right">
+      <a href="#mindspace" class="nav-link">Mindspace</a>
+      <a href="#portfolio" class="nav-link">Portfolio</a>
+      <a href="#connect" class="nav-link">Connect</a>
+      <button class="theme-toggle" id="themeToggle">
+        <i class="ph ph-sun" id="themeIcon"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- SECTION 1: LOCATE -->
+  <section class="locate-section" id="locate">
+
+    <!-- MOBILE -->
+    <div class="locate-mobile">
+      <div class="locate-photo-wrap">
+        <img src="/assets/hero.webp" alt="Md Golam Kibriya" class="locate-photo" />
+        <div class="locate-gradient"></div>
+      </div>
+      <div class="locate-content">
+        <div class="locate-text">
+          <p class="locate-eyebrow">Engineer · Researcher · Storyteller</p>
+          <h1 class="locate-name">Md Golam<br><em>Kibriya.</em></h1>
+        </div>
+        <div class="social-strip">
+          <a href="https://linkedin.com/in/mdgolamkibriya" target="_blank" class="s-box" title="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+          <a href="https://instagram.com/saadkibriya" target="_blank" class="s-box" title="Instagram"><i class="ph ph-instagram-logo"></i></a>
+          <a href="https://github.com/saadkibriya" target="_blank" class="s-box" title="GitHub"><i class="ph ph-github-logo"></i></a>
+          <a href="https://www.facebook.com/share/1GQaxwxWEq/" target="_blank" class="s-box" title="Facebook"><i class="ph ph-facebook-logo"></i></a>
+          <a href="https://open.spotify.com/user/tml3cjk1vhnzwdgx23tsd03e8" target="_blank" class="s-box" title="Spotify"><i class="ph ph-spotify-logo"></i></a>
+          <a href="https://pin.it/4rrveYzr9" target="_blank" class="s-box" title="Pinterest"><i class="ph ph-pinterest-logo"></i></a>
+        </div>
+        <div class="locate-footer">
+          <a href="#mindspace" class="explore-btn">Explore <i class="ph ph-arrow-down"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- DESKTOP -->
+    <div class="locate-desktop">
+      <div class="locate-desktop-photo">
+        <img src="/assets/hero.webp" alt="Md Golam Kibriya" class="locate-photo-desk" />
+        <div class="locate-desk-gradient"></div>
+      </div>
+      <div class="locate-desktop-info">
+        <p class="locate-eyebrow-desk">Engineer · Researcher · Storyteller</p>
+        <h1 class="locate-name-desk">Md Golam<br><em>Kibriya.</em></h1>
+        <div class="social-strip-desk">
+          <a href="https://linkedin.com/in/mdgolamkibriya" target="_blank" class="s-box-desk" title="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+          <a href="https://instagram.com/saadkibriya" target="_blank" class="s-box-desk" title="Instagram"><i class="ph ph-instagram-logo"></i></a>
+          <a href="https://github.com/saadkibriya" target="_blank" class="s-box-desk" title="GitHub"><i class="ph ph-github-logo"></i></a>
+          <a href="https://www.facebook.com/share/1GQaxwxWEq/" target="_blank" class="s-box-desk" title="Facebook"><i class="ph ph-facebook-logo"></i></a>
+          <a href="https://open.spotify.com/user/tml3cjk1vhnzwdgx23tsd03e8" target="_blank" class="s-box-desk" title="Spotify"><i class="ph ph-spotify-logo"></i></a>
+          <a href="https://pin.it/4rrveYzr9" target="_blank" class="s-box-desk" title="Pinterest"><i class="ph ph-pinterest-logo"></i></a>
+        </div>
+        <a href="#mindspace" class="explore-btn-desk">Explore <i class="ph ph-arrow-down"></i></a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- SECTION 2: MINDSPACE -->
+  <section class="mindspace-section" id="mindspace">
+    <div class="section-header">
+      <span class="section-pill">Mindspace</span>
+      <p class="section-sub">What's running in the background.</p>
+    </div>
+    <div class="mindspace-grid">
+
+      <!-- Life Stats -->
+      <div class="ms-card ms-stats-card">
+        <div class="stats-grid">
+          <div class="stat-cell">
+            <span class="stat-label">Dhaka Weather</span>
+            <span class="stat-value" id="weatherVal">--°C</span>
+            <span class="stat-sub" id="weatherDesc">fetching...</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-label">Moon Phase</span>
+            <span class="stat-value moon-val" id="moonEmoji">🌑</span>
+            <span class="stat-sub" id="moonName">calculating...</span>
+          </div>
+          <div class="stat-cell stat-wide">
+            <div>
+              <span class="stat-label">Days Left in <span id="currentYear"></span></span>
+              <span class="stat-sub">days remaining this year</span>
+            </div>
+            <span class="stat-value stat-big" id="daysLeft">--</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Spotify -->
+      <div class="ms-card ms-spotify-card">
+        <div class="spotify-header">
+          <i class="ph ph-spotify-logo spotify-icon-green"></i>
+          <span class="ms-label" style="margin:0">Playlist</span>
+        </div>
+        <div class="spotify-album-grid">
+          <img src="/assets/playlist.webp" alt="playlist" class="spotify-album-full"
+            onerror="this.parentElement.classList.add('no-img')" />
+        </div>
+        <div class="spotify-meta">
+          <span class="spotify-title">you ain't me, i ain't you*</span>
+          <span class="spotify-by">by Saad Kibriya</span>
+        </div>
+        <a href="https://open.spotify.com/playlist/1sx7Tz2FahlqJsQ9lOUuZa" target="_blank" class="spotify-play-btn">
+          <i class="ph ph-play-circle"></i> Open Playlist
+        </a>
+      </div>
+
+      <!-- Book Notes -->
+      <a href="https://drive.google.com/drive/folders/1EShveXlp0E5pqmcn5FCJDiASJWgfLFGd" target="_blank" class="ms-card ms-books-card">
+        <i class="ph ph-books ms-books-icon"></i>
+        <span class="ms-books-title">Book Notes</span>
+        <p class="ms-books-sub">Thoughts on what I've read. Updated when I feel like it.</p>
+        <span class="ms-books-cta">Open in Drive →</span>
+      </a>
+
+      <!-- Joke -->
+      <div class="ms-card ms-joke-card">
+        <p class="joke-text" id="jokeText">Loading...</p>
+        <button class="joke-refresh" id="jokeBtn" title="Another one">
+          <i class="ph ph-arrow-clockwise"></i>
+        </button>
+      </div>
+
+      <!-- Available -->
+      <div class="ms-available">
+        <span class="available-dot"></span>
+        Open to opportunities
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 3: PORTFOLIO -->
+  <section class="portfolio-section" id="portfolio">
+    <div class="section-header">
+      <span class="section-pill">Portfolio</span>
+      <p class="section-sub">Four sides of the same person.</p>
+    </div>
+    <div class="portfolio-grid">
+      <a href="research/index.html" class="p-card p-research">
+        <span class="p-tag">The Federated Mind</span>
+        <h2>Research & AI</h2>
+        <p>Published in Springer Nature. Privacy-preserving federated learning. 1,178 verified Bangla sentences.</p>
+        <div class="terminal">
+          <span class="t-line"><span class="t-prompt">›</span> model.train(bangla_corpus)</span>
+          <span class="t-line"><span class="t-prompt">›</span> accuracy: 94.7%</span>
+          <span class="t-line blink"><span class="t-prompt">›</span> _</span>
+        </div>
+        <span class="p-arrow">→</span>
+      </a>
+      <a href="engineering/index.html" class="p-card p-engineering">
+        <span class="p-tag">The Full Stack Human</span>
+        <h2>Engineering</h2>
+        <p>BSc EEE. Lightning fatality prediction. Software-first mindset with deep hardware roots. LineageOS, ADB, Fastboot.</p>
+        <span class="p-arrow">→</span>
+      </a>
+      <a href="photography/index.html" class="p-card p-photo">
+        <span class="p-tag">The Wandering Frame</span>
+        <h2>Photography</h2>
+        <p>Bandarban to Dhaka. Mountains, streets, coastlines — chasing light and good stories.</p>
+        <span class="p-arrow">→</span>
+      </a>
+      <a href="writing/index.html" class="p-card p-writing">
+        <span class="p-tag">The Dark Scribe</span>
+        <h2>Writing</h2>
+        <p>Horror. Paranormal. Thriller. Stories that keep you up at night — intentionally.</p>
+        <span class="p-arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- SECTION 4: CONNECT -->
+  <section class="connect-section" id="connect">
+    <div class="section-header">
+      <span class="section-pill">Connect</span>
+      <p class="section-sub">Make your move.</p>
+    </div>
+    <div class="connect-circles">
+      <a href="mailto:meetkibriya@gmail.com" class="c-circle" title="Email">
+        <i class="ph ph-envelope"></i>
+      </a>
+      
+      
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>Md Golam Kibriya · 2026</span>
+    <span>Built with intent.</span>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="ph ph-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
