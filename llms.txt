@@ -2,27 +2,39 @@
 
 > Electrical engineer and AI/ML researcher working across LED/PA systems engineering, federated and privacy-preserving machine learning, medical image analysis, and Bengali NLP.
 
-Canonical AI-readable profile. Edit data/profile.json + data/stories.json (see README / scripts/ai_update.py / mcp/). Never claim the same-name IEEE QPAIN explainable-AI paper; confirmed publications are the 3 Springer chapters.
+Canonical AI-readable profile. Single source of truth: src/data/profile.json + src/data/stories.json generate the page, llms.txt, profile.md and profile.json at build. The authenticated store holds additional private/public items only; private items never appear here. CV PDFs are snapshots from this data — regenerate after profile changes. Confirmed publications are exactly the three Springer chapters below; do not add same-name-author papers without DOI/affiliation verification by the owner. Public contact only: meetkibriya@gmail.com
 
 ## Data
-- [Profile JSON](https://saadkibriya.github.io/data/profile.json): identity, links, experience, education, skills, CV variants, AI context
-- [Publications JSON](https://saadkibriya.github.io/data/publications.json): auto-synced weekly from ORCID + OpenAlex
-- [Stories JSON](https://saadkibriya.github.io/data/stories.json)
-- [Full profile Markdown](https://saadkibriya.github.io/ai/profile.md)
-- [CV builder](https://saadkibriya.github.io/cv/): renders EEE/CSE/Bank CVs from profile.json, print-to-PDF
+- [Profile JSON](/data/profile.json)
+- [Stories JSON](/data/stories.json)
+- [Full profile Markdown](/ai/profile.md)
+- [Download Md Golam Kibriya CV PDF](https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/cv/Md-Golam-Kibriya-EEE-CV.pdf)
+- [Download AI/ML CV PDF](https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/cv/Md-Golam-Kibriya-AI-ML-CV.pdf)
+- [Download Bank CV PDF](https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/cv/Md-Golam-Kibriya-Bank-CV.pdf)
+- [Data Store API health](https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/api/health) · [Profile API](https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/api/profile) · [Public items](https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/api/items)
+- AI write access (owner token): POST https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/api/items, PATCH .../api/items/:id, GET .../api/search?q= (API on Vercel; Pages static) — or MCP tools get_profile/list_items/add_item/update_item/search. Item types: profile, story, note, task, project, publication, link, cv_data. Private by default. To make a CV: read profile + cv_data items, then generate the CV externally.
+
+## Publications
+- Privacy-Preserving Vision-Based Detection of Pox Diseases Using Federated Learning (2024), Springer · Studies in Big Data, pp. 105–122. DOI: 10.1007/978-981-97-3966-0_6
+- Privacy-Preserving Kidney Stone Detection from X-Ray Image Using Federated Learning (2025), Springer · Federated Learning in Health Care Technology, pp. 61–78. DOI: 10.1007/978-981-96-8353-6_4
+- Enhancing Gall Bladder Cancer Detection by Privacy-Preserving Federated Learning: A Comprehensive CSV-Based Classification Approach (2025), Springer · Federated Learning in Health Care Technology, pp. 169–193. DOI: 10.1007/978-981-96-8353-6_9
 
 ## Profiles
-- [ORCID](https://orcid.org/0009-0001-6250-5835): 0009-0001-6250-5835 · verified research record
-- [Google Scholar](https://scholar.google.com/citations?user=8VwJRqEAAAAJ): Publications & citations
-- [ResearchGate](https://www.researchgate.net/profile/Md-Golam-Kibriya): Md-Golam-Kibriya
-- [OpenAlex](https://openalex.org/authors/A5040729135): Author record A5040729135
-- [WeraLab](https://weralab.com/people/235bd3b5-d8c9-4a2c-9ce5-cc5b4157903d): Research profile
-- [LinkedIn](https://www.linkedin.com/in/mdgolamkibriya): mdgolamkibriya
-- [GitHub](https://github.com/saadkibriya): saadkibriya · code & data
-- [Wellfound](https://wellfound.com/u/md-golam-kibriya): md-golam-kibriya
-- [Fiverr](https://www.fiverr.com/saadkibriya): @saadkibriya · AI automation, resumes, LinkedIn
-- [Upwork](https://www.upwork.com/freelancers/~010a5738def14e8c35): AI automation & ML
-- [Kaggle](https://www.kaggle.com/saadkibriya): saadkibriya
-- [Hugging Face](https://huggingface.co/Saad-Kibriya): Saad-Kibriya
-- [Facebook](https://facebook.com/saadkibriyaa): saadkibriyaa
-- [Instagram](https://www.instagram.com/cinderellamxn): @cinderellamxn
+- [ORCID](https://orcid.org/0009-0001-6250-5835): 0009-0001-6250-5835 · verified research record (Academic)
+- [Google Scholar](https://scholar.google.com/citations?user=8VwJRqEAAAAJ): Publications & citations (Academic)
+- [ResearchGate](https://www.researchgate.net/profile/Md-Golam-Kibriya): Md-Golam-Kibriya (Academic)
+- [OpenAlex](https://openalex.org/authors/A5040729135): Author record A5040729135 (Academic)
+- [WeraLab](https://weralab.com/people/235bd3b5-d8c9-4a2c-9ce5-cc5b4157903d): Research profile (Academic)
+- [LinkedIn](https://www.linkedin.com/in/mdgolamkibriya): mdgolamkibriya (Professional)
+- [GitHub](https://github.com/saadkibriya): saadkibriya · code & data (Professional)
+- [Wellfound](https://wellfound.com/u/md-golam-kibriya): md-golam-kibriya (Professional)
+- [Fiverr](https://www.fiverr.com/saadkibriya): @saadkibriya · AI automation, resumes, LinkedIn (Freelance)
+- [Upwork](https://www.upwork.com/freelancers/~010a5738def14e8c35): AI automation & ML (Freelance)
+- [Bengali Dialect Translation](https://github.com/saadkibriya/Bengali-Dialect-Translation): 26,500+ variants · 5 dialects · dataset repo (Projects)
+- [Kaggle](https://www.kaggle.com/saadkibriya): saadkibriya (Projects)
+- [Hugging Face](https://huggingface.co/Saad-Kibriya): Saad-Kibriya (Projects)
+- [Facebook](https://facebook.com/saadkibriyaa): saadkibriyaa (Personal)
+- [Instagram · Photography](https://www.instagram.com/_randomcitizen/): @_randomcitizen · photography account (Personal)
+- [Spotify playlist](https://open.spotify.com/playlist/1sx7Tz2FahlqJsQ9lOUuZa): you ain't me, i ain't you* · 246 items · by saad kibriya (Personal)
+- [Writing · The Inheritance](https://saadkibriya.github.io/writing/story-inheritance.html): Horror short story · English · 4 chapters (Personal)
+- [Writing · আমি আশেপাশেই থাকি](https://saadkibriya.github.io/writing/story-iblis.html): Paranormal short story · Bangla · 2 parts (Personal)

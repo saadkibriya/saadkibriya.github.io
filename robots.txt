@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /archive/
 Sitemap: https://saadkibriya.github.io/sitemap.xml

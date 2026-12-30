@@ -1,4 +1,31 @@
 {
   "schema_version": 1,
-  "stories": []
+  "stories": [
+    {
+      "title": "The Inheritance",
+      "language": "English",
+      "genre": "Horror",
+      "format": "4 chapters",
+      "url": "https://saadkibriya.github.io/writing/story-inheritance.html",
+      "body": "The city had begun to suffocate Gautam. His pictures were ghosts — perfectly framed, perfectly lit, and utterly lifeless. This artistic emptiness drove him to seek a cure in the forgotten village of Nijhumdanga, where the shadows had learned to move on their own.",
+      "tags": [
+        "horror",
+        "short story",
+        "english"
+      ]
+    },
+    {
+      "title": "আমি আশেপাশেই থাকি",
+      "language": "Bangla",
+      "genre": "Paranormal",
+      "format": "2 parts",
+      "url": "https://saadkibriya.github.io/writing/story-iblis.html",
+      "body": "নতুন এক শহরে চাকরি হয়েছে। একা একা এই প্রথম ঈদ আমার। ঈদের নামাজে গেলাম একদম শেষ মুহূর্তে — আর পাশে দাঁড়ানো লোকটার গা থেকে একটা হালকা কটু গন্ধ নাকে আসছে।",
+      "tags": [
+        "paranormal",
+        "short story",
+        "bangla"
+      ]
+    }
+  ]
 }
