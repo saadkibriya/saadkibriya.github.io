@@ -455,25 +455,25 @@
       "label": "Kibriya Meridian",
       "subtitle": "Complete profile · every detail",
       "url": "/profile/meridian/",
-      "pdf": "https://saadkibriya-preview-4ottl5gin-saadkibriya.vercel.app/cv/Kibriya-Meridian.pdf"
+      "pdf": "/cv/Kibriya-Meridian.pdf"
     },
     {
       "label": "Kibriya Midnight",
       "subtitle": "Electrical engineering",
       "url": "/profile/midnight/",
-      "pdf": "https://saadkibriya-preview-4ottl5gin-saadkibriya.vercel.app/cv/Kibriya-Midnight.pdf"
+      "pdf": "/cv/Kibriya-Midnight.pdf"
     },
     {
       "label": "Kibriya Intelligence",
       "subtitle": "Programming & AI",
       "url": "/profile/intelligence/",
-      "pdf": "https://saadkibriya-preview-4ottl5gin-saadkibriya.vercel.app/cv/Kibriya-Intelligence.pdf"
+      "pdf": "/cv/Kibriya-Intelligence.pdf"
     },
     {
-      "label": "Kibriya Starlight",
-      "subtitle": "Banking & finance",
-      "url": "/profile/starlight/",
-      "pdf": "https://saadkibriya-preview-4ottl5gin-saadkibriya.vercel.app/cv/Kibriya-Starlight.pdf"
+      "label": "Kibriya Vault",
+      "subtitle": "Finance profile",
+      "url": "/profile/vault/",
+      "pdf": "/cv/Kibriya-Vault.pdf"
     }
   ],
   "skill_groups": [
@@ -631,9 +631,9 @@
         "role": "Professional reference"
       },
       {
-        "name": "Professional / banking reference",
-        "title": "To be confirmed by owner; available on request",
-        "role": "Banking reference placeholder — ask owner"
+        "name": "Durjoy Mistry",
+        "title": "Assistant Professor, University of Asia Pacific (UAP)",
+        "role": "Professional reference"
       }
     ],
     "note": "Public: names/titles/office email only. Personal phone/email never publish; contact details on request with permission."

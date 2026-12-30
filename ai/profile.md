@@ -65,12 +65,12 @@ Federated Learning, Privacy-Preserving ML, Medical Image Analysis, Computer Visi
 - [Kibriya Meridian](/profile/meridian/)
 - [Kibriya Midnight](/profile/midnight/)
 - [Kibriya Intelligence](/profile/intelligence/)
-- [Kibriya Starlight](/profile/starlight/)
+- [Kibriya Vault](/profile/vault/)
 
 ## References (by CV type; public names/titles/office email only)
 - engineering_academic: Dr. A.H.M. Iftekharul Ferdous, Associate Professor, Dept. of EEE, Pabna University of Science and Technology (PUST) (iferdous.eee@pust.ac.bd); Durjoy Mistry, Assistant Professor, University of Asia Pacific (UAP)
 - research: Durjoy Mistry, Assistant Professor, University of Asia Pacific (UAP); Dr. A.H.M. Iftekharul Ferdous, Associate Professor, Dept. of EEE, PUST (iferdous.eee@pust.ac.bd)
-- bank_professional: Dr. A.H.M. Iftekharul Ferdous, Associate Professor, Dept. of EEE, PUST (iferdous.eee@pust.ac.bd); Professional / banking reference, To be confirmed by owner; available on request
+- bank_professional: Dr. A.H.M. Iftekharul Ferdous, Associate Professor, Dept. of EEE, PUST (iferdous.eee@pust.ac.bd); Durjoy Mistry, Assistant Professor, University of Asia Pacific (UAP)
 
 ## Links
 - [ORCID](https://orcid.org/0009-0001-6250-5835): 0009-0001-6250-5835 · verified research record (Academic)
