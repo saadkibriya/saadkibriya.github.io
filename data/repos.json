@@ -1,0 +1,26 @@
+{
+  "synced": "2026-12-30",
+  "repos": [
+    {
+      "name": "Bengali-Dialect-Translation",
+      "description": "Bengali standard/dialect sentence pairs collected for translation and NLP research.",
+      "language": "Data",
+      "stars": 0,
+      "url": "https://github.com/saadkibriya/Bengali-Dialect-Translation"
+    },
+    {
+      "name": "bengali-dialects-data",
+      "description": "A language data collection project containing standard Bengali sentences and their regional dialect variants for the purpose of research into natural language processing.",
+      "language": "Python",
+      "stars": 0,
+      "url": "https://github.com/saadkibriya/bengali-dialects-data"
+    },
+    {
+      "name": "saadkibriya.github.io",
+      "description": "This site \u2014 static, auto-synced from ORCID, OpenAlex and GitHub.",
+      "language": "HTML",
+      "stars": 1,
+      "url": "https://github.com/saadkibriya/saadkibriya.github.io"
+    }
+  ]
+}
