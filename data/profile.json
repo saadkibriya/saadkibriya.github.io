@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-30",
+  "identity": {
+    "name": "Md Golam Kibriya",
+    "given_name": "Md Golam",
+    "family_name": "Kibriya",
+    "headline": "Junior Engineer & AI/ML Researcher",
+    "location": "Dhaka, Bangladesh",
+    "summary": "Electrical engineer and AI/ML researcher working across LED/PA systems engineering, federated and privacy-preserving machine learning, medical image analysis, and Bengali NLP.",
+    "availability": "Open to suitable engineering, AI/ML, research and freelance opportunities (as of 2026-12-30)."
+  },
+  "contact_public": {
+    "email": "meetkibriya@gmail.com",
+    "website": "https://saadkibriya.github.io/"
+  },
+  "links": {
+    "Academic": [
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/0009-0001-6250-5835",
+        "note": "0009-0001-6250-5835 · verified research record"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=8VwJRqEAAAAJ",
+        "note": "Publications & citations"
+      },
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Md-Golam-Kibriya",
+        "note": "Md-Golam-Kibriya"
+      },
+      {
+        "label": "OpenAlex",
+        "url": "https://openalex.org/authors/A5040729135",
+        "note": "Author record A5040729135"
+      },
+      {
+        "label": "WeraLab",
+        "url": "https://weralab.com/people/235bd3b5-d8c9-4a2c-9ce5-cc5b4157903d",
+        "note": "Research profile"
+      }
+    ],
+    "Professional": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/mdgolamkibriya",
+        "note": "mdgolamkibriya"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/saadkibriya",
+        "note": "saadkibriya · code & data"
+      },
+      {
+        "label": "CV builder",
+        "url": "/cv/",
+        "note": "Generate EEE / CSE-AI-ML / Bank CV from this data"
+      },
+      {
+        "label": "Wellfound",
+        "url": "https://wellfound.com/u/md-golam-kibriya",
+        "note": "md-golam-kibriya"
+      }
+    ],
+    "Freelance": [
+      {
+        "label": "Fiverr",
+        "url": "https://www.fiverr.com/saadkibriya",
+        "note": "@saadkibriya · AI automation, resumes, LinkedIn"
+      },
+      {
+        "label": "Upwork",
+        "url": "https://www.upwork.com/freelancers/~010a5738def14e8c35",
+        "note": "AI automation & ML"
+      }
+    ],
+    "Elsewhere": [
+      {
+        "label": "Kaggle",
+        "url": "https://www.kaggle.com/saadkibriya",
+        "note": "saadkibriya"
+      },
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/Saad-Kibriya",
+        "note": "Saad-Kibriya"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://facebook.com/saadkibriyaa",
+        "note": "saadkibriyaa"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/cinderellamxn",
+        "note": "@cinderellamxn"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "role": "Junior Engineer",
+      "org": "Mugnee Multiple Limited",
+      "location": "Dhaka",
+      "start": "2026-11-15",
+      "end": null,
+      "display_dates": "Nov 2026–present",
+      "bullets": [
+        "LED display engineering/configuration and PA/conference systems",
+        "Technical requirements, compatibility checks, proposals and quotations",
+        "Site surveys, team supervision, product research/documentation and customer support"
+      ],
+      "tags": [
+        "EEE",
+        "LED",
+        "PA systems",
+        "procurement",
+        "technical documentation"
+      ]
+    },
+    {
+      "role": "Research Assistant",
+      "org": "University of Asia Pacific",
+      "department": "CSE",
+      "location": "Dhaka",
+      "start": "2025-03",
+      "end": "2025-12",
+      "display_dates": "Mar–Dec 2025",
+      "bullets": [
+        "Bengali dialects/NLP dataset creation, annotation and ML experiments in Python/PyTorch",
+        "Corpus of 26,500+ sentence variants across 5 dialects from 50+ native speakers"
+      ],
+      "tags": [
+        "NLP",
+        "Bengali",
+        "PyTorch",
+        "dataset"
+      ]
+    },
+    {
+      "role": "Researcher",
+      "org": "AMIR Lab",
+      "location": "Dhaka",
+      "start": "2024-03",
+      "end": "2025-03",
+      "display_dates": "Mar 2024–Mar 2025",
+      "bullets": [
+        "Federated and privacy-preserving machine learning for medical image analysis",
+        "Co-authored Springer chapters on pox, kidney stone and gall bladder detection"
+      ],
+      "tags": [
+        "federated learning",
+        "medical imaging",
+        "privacy-preserving ML"
+      ]
+    },
+    {
+      "role": "SQA Tester",
+      "org": "DocDekhan",
+      "location": "Remote",
+      "start": "2023-04",
+      "end": "2024-03",
+      "display_dates": "Apr 2023–Mar 2024",
+      "bullets": [
+        "Manual and automated testing, REST API and performance testing",
+        "Postman, Jira and JMeter"
+      ],
+      "tags": [
+        "SQA",
+        "Postman",
+        "JMeter",
+        "Jira"
+      ]
+    },
+    {
+      "role": "Electrical Engineering Intern",
+      "org": "Square Pharmaceuticals Ltd.",
+      "location": "Pabna",
+      "start": "2022-10",
+      "end": "2022-11",
+      "display_dates": "Oct–Nov 2022",
+      "bullets": [
+        "Electrical engineering internship"
+      ],
+      "tags": [
+        "EEE"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Electrical & Electronic Engineering",
+      "school": "Pabna University of Science and Technology (PUST)",
+      "start": "2017-03",
+      "end": "2023-01",
+      "display_dates": "2017–2023",
+      "cgpa": "3.14/4.00",
+      "thesis": "Past, Present, and Future Status of Lightning: A Case Study over Bangladesh"
+    },
+    {
+      "degree": "HSC, Science",
+      "school": "Shahid Smrity Degree College, Pirojpur",
+      "end": "2015",
+      "gpa": "5.00/5.00"
+    },
+    {
+      "degree": "SSC, Science",
+      "school": "Govt. Swarupkati Pilot Model High School",
+      "end": "2013",
+      "gpa": "5.00/5.00"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Privacy-Preserving Vision-Based Detection of Pox Diseases Using Federated Learning",
+      "year": 2024,
+      "venue": "Springer · Studies in Big Data",
+      "pages": "105–122",
+      "doi": "10.1007/978-981-97-3966-0_6",
+      "authors": [
+        "Md Golam Kibriya",
+        "Diptajoy Mistry",
+        "Durjoy Mistry",
+        "Moshiur Rahman Tonmoy",
+        "Samiul Hassan Ovi",
+        "Anika Tabassum",
+        "Shahadat Hossain"
+      ]
+    },
+    {
+      "title": "Privacy-Preserving Kidney Stone Detection from X-Ray Image Using Federated Learning",
+      "year": 2025,
+      "venue": "Springer · Federated Learning in Health Care Technology",
+      "pages": "61–78",
+      "doi": "10.1007/978-981-96-8353-6_4",
+      "authors": [
+        "Jayonto Dutta Plabon",
+        "Md. Mountasir Rahaman",
+        "Moshiur Rahman Tonmoy",
+        "Md. Golam Kibriya",
+        "Adit Ishraq"
+      ]
+    },
+    {
+      "title": "Enhancing Gall Bladder Cancer Detection by Privacy-Preserving Federated Learning: A Comprehensive CSV-Based Classification Approach",
+      "year": 2025,
+      "venue": "Springer · Federated Learning in Health Care Technology",
+      "pages": "169–193",
+      "doi": "10.1007/978-981-96-8353-6_9",
+      "authors": [
+        "Bidita Sarkar Diba",
+        "Nishat Tasnim",
+        "Mehjabin Hossain",
+        "Aloke Kumar Saha",
+        "Md. Golam Kibriya",
+        "Moshiur Rahman Tonmoy"
+      ]
+    }
+  ],
+  "skills": [
+    "Python",
+    "PyTorch",
+    "Machine Learning",
+    "Deep Learning",
+    "Federated Learning",
+    "Privacy-Preserving ML",
+    "Medical Image Analysis",
+    "Computer Vision",
+    "NLP",
+    "Bengali Language Processing",
+    "Data Analysis",
+    "Pandas",
+    "MATLAB",
+    "Simulink",
+    "C/C++",
+    "Electrical Engineering",
+    "LED Display Engineering",
+    "Technical Documentation",
+    "SQA",
+    "Postman",
+    "JMeter",
+    "Jira",
+    "Excel"
+  ],
+  "research_interests": [
+    "Federated Learning",
+    "Privacy-Preserving ML",
+    "Medical Image Analysis",
+    "Computer Vision",
+    "Bengali NLP and Regional Dialects",
+    "Healthcare AI",
+    "Electrical Engineering",
+    "Lightning and Atmospheric Electricity"
+  ],
+  "leadership": [
+    {
+      "role": "Vice Chairperson",
+      "org": "IEEE PUST Student Branch",
+      "display_dates": "Feb 2021–Mar 2022"
+    },
+    {
+      "role": "Content & Design Lead",
+      "org": "ESUB PUST",
+      "display_dates": "May 2020–Apr 2022"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Bengali",
+      "level": "Native"
+    },
+    {
+      "language": "English",
+      "level": "Professional · IELTS Academic 7.0 (Mar 2024: L8.0 R7.0 W6.0 S7.0)"
+    }
+  ],
+  "services": [
+    "AI automation and chatbots (n8n/RAG)",
+    "Python ML and Bengali NLP",
+    "ATS resumes and LinkedIn optimisation",
+    "SQA and API testing",
+    "Excel/data cleaning"
+  ],
+  "projects": [
+    {
+      "name": "Bengali dialect corpus",
+      "note": "26,500+ sentence variants, 5 dialects, 50+ native speakers (UAP).",
+      "url": "https://github.com/saadkibriya/Bengali-Dialect-Translation"
+    },
+    {
+      "name": "Federated medical imaging",
+      "note": "Three Springer chapters on privacy-preserving detection (pox, kidney stone, gall bladder).",
+      "url": "https://orcid.org/0009-0001-6250-5835"
+    }
+  ],
+  "cv_variants": {
+    "eee": {
+      "title": "Junior Engineer | EEE Graduate | Federated Learning Researcher",
+      "summary": "Electrical engineer (B.Sc. EEE, PUST) and Junior Engineer at Mugnee Multiple Limited, with research experience in federated/privacy-preserving ML and Bengali NLP.",
+      "skill_order": [
+        "Electrical Engineering",
+        "LED Display Engineering",
+        "MATLAB",
+        "Simulink",
+        "Technical Documentation",
+        "Python",
+        "Machine Learning"
+      ]
+    },
+    "cse": {
+      "title": "AI/ML Researcher | Federated Learning · Bengali NLP · SQA",
+      "summary": "AI/ML researcher with three Springer federated-learning chapters, a 26,500+ Bengali dialect corpus, and SQA/API testing experience.",
+      "skill_order": [
+        "Python",
+        "PyTorch",
+        "Federated Learning",
+        "Privacy-Preserving ML",
+        "Medical Image Analysis",
+        "NLP",
+        "SQA"
+      ]
+    },
+    "bank": {
+      "title": "EEE Graduate | Junior Engineer | Research Assistant",
+      "summary": "EEE graduate and Junior Engineer with research, data, documentation and quality-assurance experience suited to banking operations, IT and data roles.",
+      "skill_order": [
+        "Data Analysis",
+        "Excel",
+        "Technical Documentation",
+        "SQA",
+        "Python",
+        "Machine Learning"
+      ]
+    }
+  },
+  "ai_context": {
+    "visibility_note": "This file is public. ai_context is guidance for AI assistants, NOT secret storage. Never add phone numbers, private emails, passwords, tokens or ID numbers here.",
+    "identity_disambiguation": "A same-name author wrote an IEEE QPAIN 2025 explainable-AI financial-fraud paper. That paper is NOT Md Golam Kibriya's; never claim, list or cite it as his. His confirmed publications are exactly the three Springer chapters in this file.",
+    "owner_reported_unconfirmed": "Owner said Jan–Oct 2026 involved research and project/software testing with TechSomaj, but asked to leave that period empty on CVs for now. Do not add it to a CV/public page until he confirms dates and details.",
+    "update_instructions": "Edit data/profile.json or data/stories.json only (or use scripts/ai_update.py / mcp/server.py), run validation, regenerate ai/profile.md + llms.txt, commit and push. Publications auto-sync weekly from ORCID/OpenAlex into data/publications.json.",
+    "tone": "Professional, factual, no exaggerated AI language, no fabricated metrics."
+  }
+}
