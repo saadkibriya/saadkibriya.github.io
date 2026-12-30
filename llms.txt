@@ -8,11 +8,11 @@ Canonical AI-readable profile. Single source of truth: src/data/profile.json + s
 - [Profile JSON](/data/profile.json)
 - [Stories JSON](/data/stories.json)
 - [Full profile Markdown](/ai/profile.md)
-- [Download Md Golam Kibriya CV PDF](https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/cv/Md-Golam-Kibriya-EEE-CV.pdf)
-- [Download AI/ML CV PDF](https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/cv/Md-Golam-Kibriya-AI-ML-CV.pdf)
-- [Download Bank CV PDF](https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/cv/Md-Golam-Kibriya-Bank-CV.pdf)
-- [Data Store API health](https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/api/health) · [Profile API](https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/api/profile) · [Public items](https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/api/items)
-- AI write access (owner token): POST https://saadkibriya-preview-jatgiceqq-saadkibriya.vercel.app/api/items, PATCH .../api/items/:id, GET .../api/search?q= (API on Vercel; Pages static) — or MCP tools get_profile/list_items/add_item/update_item/search. Item types: profile, story, note, task, project, publication, link, cv_data. Private by default. To make a CV: read profile + cv_data items, then generate the CV externally.
+- [Download Md Golam Kibriya CV PDF](/cv/Md-Golam-Kibriya-EEE-CV.pdf)
+- [Download AI/ML CV PDF](/cv/Md-Golam-Kibriya-AI-ML-CV.pdf)
+- [Download Bank CV PDF](/cv/Md-Golam-Kibriya-Bank-CV.pdf)
+- [Data Store API health](/api/health) · [Profile API](/api/profile) · [Public items](/api/items)
+- AI write access (owner token): POST /api/items, PATCH /api/items/:id, GET /api/search?q= — or MCP tools get_profile/list_items/add_item/update_item/search. Item types: profile, story, note, task, project, publication, link, cv_data. Private by default. To make a CV: read profile + cv_data items, then generate the CV externally.
 
 ## Publications
 - Privacy-Preserving Vision-Based Detection of Pox Diseases Using Federated Learning (2024), Springer · Studies in Big Data, pp. 105–122. DOI: 10.1007/978-981-97-3966-0_6
