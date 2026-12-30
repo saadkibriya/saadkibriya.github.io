@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CV Builder — Md Golam Kibriya</title><meta name="description" content="Generate Md Golam Kibriya's EEE, CSE/AI-ML or Bank CV live from data/profile.json. Print to PDF or download Markdown/JSON.">
+<link rel="stylesheet" href="/style.css"></head><body>
+<header><a class="brand" href="/"><span class="mono">GK</span> Md Golam Kibriya</a><nav><a href="/">Home</a><button id="theme" aria-label="Toggle theme">◐</button></nav></header>
+<main id="main"><section class="hero"><p class="eyebrow">CV builder · data-driven</p><h1>Generate my CV</h1>
+<p class="sub">Rendered live from <a href="/data/profile.json">data/profile.json</a> — update the data once, every CV variant updates. Print → Save as PDF, or download Markdown/JSON for an AI to tailor.</p>
+<div class="cv-controls" role="group" aria-label="CV variant">
+<button data-v="eee" aria-pressed="true">EEE</button><button data-v="cse" aria-pressed="false">CSE / AI-ML</button><button data-v="bank" aria-pressed="false">Bank</button>
+<button id="print">Print / PDF</button><button id="dl-md">Download .md</button><button id="dl-json">Download .json</button>
+<a class="btn" href="https://drive.google.com/drive/folders/1_F31WTvNC3Mx7re9iQAwxwE9mZHRwinA">Tailored PDFs (Drive) ↗</a></div>
+<div id="cv" class="cv-sheet" aria-live="polite"><p class="note">Loading profile data…</p></div></section>
+<footer><p>© <span id="yr"></span> Md Golam Kibriya · <a href="/">Home</a> · <a href="/llms.txt">llms.txt</a></p></footer></main>
+<script>
+const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+let P=null,V="eee";
+function md(v){const x=P.cv_variants[v],sk=x.skill_order.concat(P.skills.filter(s=>!x.skill_order.includes(s)));
+ return `# ${P.identity.name}\n**${x.title}** · ${P.identity.location} · ${P.contact_public.email} · ${P.contact_public.website}\n\n## Summary\n${x.summary}\n\n## Experience\n`+
+ P.experience.map(e=>`### ${e.role} — ${e.org} (${e.display_dates})\n`+e.bullets.map(b=>"- "+b).join("\n")).join("\n\n")+
+ `\n\n## Education\n`+P.education.map(e=>`- **${e.degree}**, ${e.school} (${e.display_dates||e.end})${e.cgpa?" · CGPA "+e.cgpa:""}`).join("\n")+
+ `\n\n## Publications\n`+P.publications.map(p=>`- ${p.title} (${p.year}). ${p.venue}. DOI: ${p.doi}`).join("\n")+
+ `\n\n## Skills\n${sk.join(", ")}\n\n## Languages\n`+P.languages.map(l=>`- ${l.language}: ${l.level}`).join("\n")+"\n"}
+function render(){const x=P.cv_variants[V],sk=x.skill_order.concat(P.skills.filter(s=>!x.skill_order.includes(s)));
+ document.getElementById("cv").innerHTML=`<h1>${esc(P.identity.name)}</h1><p><strong>${esc(x.title)}</strong><br>${esc(P.identity.location)} · ${esc(P.contact_public.email)} · ${esc(P.contact_public.website)}</p>
+ <h2>Summary</h2><p>${esc(x.summary)}</p><h2>Experience</h2>`+
+ P.experience.map(e=>`<h3>${esc(e.role)} — ${esc(e.org)} <small>(${esc(e.display_dates)})</small></h3><ul>${e.bullets.map(b=>`<li>${esc(b)}</li>`).join("")}</ul>`).join("")+
+ `<h2>Education</h2><ul>${P.education.map(e=>`<li><strong>${esc(e.degree)}</strong>, ${esc(e.school)} (${esc(e.display_dates||e.end)})${e.cgpa?" · CGPA "+esc(e.cgpa):""}</li>`).join("")}</ul>
+ <h2>Publications</h2><ul>${P.publications.map(p=>`<li>${esc(p.title)} (${p.year}). ${esc(p.venue)}. <a href="https://doi.org/${esc(p.doi)}">DOI: ${esc(p.doi)}</a></li>`).join("")}</ul>
+ <h2>Skills</h2><p>${esc(sk.join(", "))}</p><h2>Languages</h2><ul>${P.languages.map(l=>`<li>${esc(l.language)}: ${esc(l.level)}</li>`).join("")}</ul>`}
+function dl(name,text,type){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{V=b.dataset.v;document.querySelectorAll("[data-v]").forEach(x=>x.setAttribute("aria-pressed",x===b));if(P)render()});
+document.getElementById("print").onclick=()=>print();
+document.getElementById("dl-md").onclick=()=>P&&dl(`Md_Golam_Kibriya_${V.toUpperCase()}_CV.md`,md(V),"text/markdown");
+document.getElementById("dl-json").onclick=()=>P&&dl("profile.json",JSON.stringify(P,null,2),"application/json");
+fetch("/data/profile.json").then(x=>x.json()).then(d=>{P=d;render()}).catch(()=>{document.getElementById("cv").innerHTML='<p class="note">Could not load /data/profile.json.</p>'});
+</script><script src="/script.js" defer></script></body></html>
