@@ -452,16 +452,28 @@
   },
   "cv_downloads": [
     {
-      "label": "Md Golam Kibriya CV",
-      "url": "https://saadkibriya-preview-g4iwpf29j-saadkibriya.vercel.app/cv/Md-Golam-Kibriya-EEE-CV.pdf"
+      "label": "Kibriya Profile Max",
+      "subtitle": "Complete · every detail",
+      "url": "/profile/max/",
+      "pdf": "https://saadkibriya-preview-7brxbio3q-saadkibriya.vercel.app/cv/Kibriya-Profile-Max.pdf"
     },
     {
-      "label": "AI/ML CV",
-      "url": "https://saadkibriya-preview-g4iwpf29j-saadkibriya.vercel.app/cv/Md-Golam-Kibriya-AI-ML-CV.pdf"
+      "label": "Kibriya Profile",
+      "subtitle": "Electrical engineering",
+      "url": "/profile/electrical/",
+      "pdf": "https://saadkibriya-preview-7brxbio3q-saadkibriya.vercel.app/cv/Kibriya-Profile.pdf"
     },
     {
-      "label": "Bank CV",
-      "url": "https://saadkibriya-preview-g4iwpf29j-saadkibriya.vercel.app/cv/Md-Golam-Kibriya-Bank-CV.pdf"
+      "label": "Kibriya Profile Pro",
+      "subtitle": "Programming & AI",
+      "url": "/profile/pro/",
+      "pdf": "https://saadkibriya-preview-7brxbio3q-saadkibriya.vercel.app/cv/Kibriya-Profile-Pro.pdf"
+    },
+    {
+      "label": "Kibriya Profile Air",
+      "subtitle": "Banking & finance",
+      "url": "/profile/air/",
+      "pdf": "https://saadkibriya-preview-7brxbio3q-saadkibriya.vercel.app/cv/Kibriya-Profile-Air.pdf"
     }
   ],
   "skill_groups": [

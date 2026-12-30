@@ -62,9 +62,10 @@ Federated Learning, Privacy-Preserving ML, Medical Image Analysis, Computer Visi
 - Excel/data cleaning
 
 ## CV downloads (direct PDF, no sign-in)
-- [Md Golam Kibriya CV](/cv/Md-Golam-Kibriya-EEE-CV.pdf)
-- [AI/ML CV](/cv/Md-Golam-Kibriya-AI-ML-CV.pdf)
-- [Bank CV](/cv/Md-Golam-Kibriya-Bank-CV.pdf)
+- [Kibriya Profile Max](/profile/max/)
+- [Kibriya Profile](/profile/electrical/)
+- [Kibriya Profile Pro](/profile/pro/)
+- [Kibriya Profile Air](/profile/air/)
 
 ## References (by CV type; public names/titles/office email only)
 - engineering_academic: Dr. A.H.M. Iftekharul Ferdous, Associate Professor, Dept. of EEE, Pabna University of Science and Technology (PUST) (iferdous.eee@pust.ac.bd); Durjoy Mistry, Assistant Professor, University of Asia Pacific (UAP)
