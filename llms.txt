@@ -1,0 +1,28 @@
+# Md Golam Kibriya
+
+> Electrical engineer and AI/ML researcher working across LED/PA systems engineering, federated and privacy-preserving machine learning, medical image analysis, and Bengali NLP.
+
+Canonical AI-readable profile. Edit data/profile.json + data/stories.json (see README / scripts/ai_update.py / mcp/). Never claim the same-name IEEE QPAIN explainable-AI paper; confirmed publications are the 3 Springer chapters.
+
+## Data
+- [Profile JSON](https://saadkibriya.github.io/data/profile.json): identity, links, experience, education, skills, CV variants, AI context
+- [Publications JSON](https://saadkibriya.github.io/data/publications.json): auto-synced weekly from ORCID + OpenAlex
+- [Stories JSON](https://saadkibriya.github.io/data/stories.json)
+- [Full profile Markdown](https://saadkibriya.github.io/ai/profile.md)
+- [CV builder](https://saadkibriya.github.io/cv/): renders EEE/CSE/Bank CVs from profile.json, print-to-PDF
+
+## Profiles
+- [ORCID](https://orcid.org/0009-0001-6250-5835): 0009-0001-6250-5835 · verified research record
+- [Google Scholar](https://scholar.google.com/citations?user=8VwJRqEAAAAJ): Publications & citations
+- [ResearchGate](https://www.researchgate.net/profile/Md-Golam-Kibriya): Md-Golam-Kibriya
+- [OpenAlex](https://openalex.org/authors/A5040729135): Author record A5040729135
+- [WeraLab](https://weralab.com/people/235bd3b5-d8c9-4a2c-9ce5-cc5b4157903d): Research profile
+- [LinkedIn](https://www.linkedin.com/in/mdgolamkibriya): mdgolamkibriya
+- [GitHub](https://github.com/saadkibriya): saadkibriya · code & data
+- [Wellfound](https://wellfound.com/u/md-golam-kibriya): md-golam-kibriya
+- [Fiverr](https://www.fiverr.com/saadkibriya): @saadkibriya · AI automation, resumes, LinkedIn
+- [Upwork](https://www.upwork.com/freelancers/~010a5738def14e8c35): AI automation & ML
+- [Kaggle](https://www.kaggle.com/saadkibriya): saadkibriya
+- [Hugging Face](https://huggingface.co/Saad-Kibriya): Saad-Kibriya
+- [Facebook](https://facebook.com/saadkibriyaa): saadkibriyaa
+- [Instagram](https://www.instagram.com/cinderellamxn): @cinderellamxn
