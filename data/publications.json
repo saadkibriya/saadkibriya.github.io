@@ -1,0 +1,27 @@
+{
+  "synced": "2026-12-30",
+  "source": "ORCID + OpenAlex + GitHub",
+  "publications": [
+    {
+      "title": "Privacy-Preserving Vision-Based Detection of Pox Diseases Using Federated Learning",
+      "year": 2024,
+      "venue": "Springer \u00b7 Studies in Big Data",
+      "doi": "10.1007/978-981-97-3966-0_6",
+      "citations_openalex": 8
+    },
+    {
+      "title": "Enhancing Gall Bladder Cancer Detection by Privacy-Preserving Federated Learning: A Comprehensive CSV-Based Classification Approach",
+      "year": 2025,
+      "venue": "Springer \u00b7 Federated Learning in Health Care Technology",
+      "doi": "10.1007/978-981-96-8353-6_9",
+      "citations_openalex": 0
+    },
+    {
+      "title": "Privacy-Preserving Kidney Stone Detection from\u00a0X-Ray Image Using Federated Learning",
+      "year": 2025,
+      "venue": "Springer \u00b7 Federated Learning in Health Care Technology",
+      "doi": "10.1007/978-981-96-8353-6_4",
+      "citations_openalex": 1
+    }
+  ]
+}
