@@ -8,10 +8,10 @@ Canonical AI-readable profile. Single source of truth: src/data/profile.json + s
 - [Profile JSON](/data/profile.json)
 - [Stories JSON](/data/stories.json)
 - [Full profile Markdown](/ai/profile.md)
-- [Download Kibriya Profile Max PDF](/profile/max/)
-- [Download Kibriya Profile PDF](/profile/electrical/)
-- [Download Kibriya Profile Pro PDF](/profile/pro/)
-- [Download Kibriya Profile Air PDF](/profile/air/)
+- [Download Kibriya Meridian PDF](/profile/meridian/)
+- [Download Kibriya Midnight PDF](/profile/midnight/)
+- [Download Kibriya Intelligence PDF](/profile/intelligence/)
+- [Download Kibriya Starlight PDF](/profile/starlight/)
 - [Data Store API health](/api/health) · [Profile API](/api/profile) · [Public items](/api/items)
 - AI write access (owner token): POST /api/items, PATCH /api/items/:id, GET /api/search?q= — or MCP tools get_profile/list_items/add_item/update_item/search. Item types: profile, story, note, task, project, publication, link, cv_data. Private by default. To make a CV: read profile + cv_data items, then generate the CV externally.
 
