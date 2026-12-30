@@ -452,26 +452,26 @@
   },
   "cv_downloads": [
     {
-      "label": "Kibriya Meridian",
-      "subtitle": "Complete profile · every detail",
+      "label": "Complete Professional Profile",
+      "subtitle": "All experience, research and skills",
       "url": "/profile/meridian/",
       "pdf": "/cv/Kibriya-Meridian.pdf"
     },
     {
-      "label": "Kibriya Midnight",
-      "subtitle": "Electrical engineering",
+      "label": "Electrical Engineering Profile",
+      "subtitle": "LED/PA systems, power and plant engineering",
       "url": "/profile/midnight/",
       "pdf": "/cv/Kibriya-Midnight.pdf"
     },
     {
-      "label": "Kibriya Intelligence",
-      "subtitle": "Programming & AI",
+      "label": "Programming & AI Profile",
+      "subtitle": "AI/ML research, Python and software QA",
       "url": "/profile/intelligence/",
       "pdf": "/cv/Kibriya-Intelligence.pdf"
     },
     {
-      "label": "Kibriya Vault",
-      "subtitle": "Finance profile",
+      "label": "Banking & Finance Profile",
+      "subtitle": "Operations, data accuracy and customer service",
       "url": "/profile/vault/",
       "pdf": "/cv/Kibriya-Vault.pdf"
     }
