@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Photography — Random Citizen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --bg:#080808;--s1:#0f0f0f;--s2:#181818;--s3:#222;
+  --border:rgba(255,255,255,.06);--text:#e4e0d8;
+  --muted:#726d67;--subtle:#3d3830;
+  --gold:#c8a96e;--gold-dim:#7a6338;--r:14px;
+}
+[data-theme="light"]{
+  --bg:#f4f1eb;--s1:#fdfcf8;--s2:#f4f1eb;--s3:#ece8df;
+  --border:rgba(0,0,0,.07);--text:#1a1714;
+  --muted:#68635e;--subtle:#bdb6a8;
+  --gold:#8a6830;--gold-dim:#c8a96e;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;transition:background .3s,color .3s;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+/* grain overlay */
+body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.45;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E")}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:99;display:flex;align-items:center;justify-content:space-between;padding:11px 28px;background:var(--s1);border-bottom:1px solid var(--border);backdrop-filter:blur(20px)}
+.nav-l{display:flex;align-items:center;gap:12px}
+.nav-back{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);background:var(--s2);border:1px solid var(--border);border-radius:8px;padding:5px 13px;transition:all .2s;letter-spacing:.3px}
+.nav-back:hover{color:var(--text);border-color:var(--subtle)}
+.nav-back svg{width:11px;height:11px}
+.nav-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--subtle)}
+.nav-r{display:flex;gap:7px}
+.nav-btn{width:33px;height:33px;border-radius:8px;border:1px solid var(--border);background:var(--s2);color:var(--muted);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.nav-btn:hover{color:var(--text);border-color:var(--subtle)}
+.nav-btn svg{width:15px;height:15px}
+
+/* HERO */
+.hero{padding:88px 28px 64px;position:relative;z-index:1;max-width:1040px;margin:0 auto}
+.hero-eyebrow{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);opacity:.85;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.hero-eyebrow::after{content:'';height:1px;width:60px;background:var(--gold-dim);opacity:.5}
+.hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(46px,7.5vw,90px);line-height:1;letter-spacing:-2px;color:var(--text);font-weight:300}
+.hero-title em{font-style:italic;color:var(--muted)}
+.hero-body{display:grid;grid-template-columns:1fr 320px;gap:56px;align-items:end;margin-top:36px}
+@media(max-width:780px){.hero-body{grid-template-columns:1fr;gap:28px}}
+.hero-bio{font-size:15px;line-height:1.82;color:var(--muted);font-weight:300}
+.hero-bio p+p{margin-top:14px}
+.hero-bio strong{color:var(--text);font-weight:500}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.stat-box{background:var(--s1);border:1px solid var(--border);padding:18px 16px}
+.stat-box:first-child{border-radius:var(--r) 0 0 var(--r)}
+.stat-box:last-child{border-radius:0 var(--r) var(--r) 0}
+.stat-n{font-family:'Cormorant Garamond',serif;font-size:32px;letter-spacing:-1.5px;color:var(--gold);line-height:1;display:block}
+.stat-l{font-size:10px;letter-spacing:.8px;color:var(--subtle);margin-top:4px;display:block;text-transform:uppercase}
+
+/* GEAR */
+.gear-strip{max-width:1040px;margin:0 auto 52px;padding:0 28px;position:relative;z-index:1}
+.gear-row{display:flex;gap:7px;flex-wrap:wrap}
+.gear-chip{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);border:1px solid var(--border);border-radius:6px;padding:5px 12px;letter-spacing:.2px}
+.gear-chip svg{width:11px;height:11px}
+.gear-chip.current{border-color:var(--gold-dim);color:var(--gold)}
+
+/* FEED SECTION */
+.section-wrap{max-width:1040px;margin:0 auto;padding:0 28px 80px;position:relative;z-index:1}
+.feed-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;flex-wrap:wrap;gap:12px}
+.sec-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--subtle)}
+.live-badge{display:inline-flex;align-items:center;gap:6px;font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
+.live-dot{width:5px;height:5px;border-radius:50%;background:#5aab6e;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* BEHOLD WIDGET STYLING */
+.behold-wrap{
+  position:relative;
+  z-index:1;
+}
+/* Override Behold widget styles to blend with the dark theme */
+behold-widget{
+  --behold-widget-background: transparent;
+  display:block;
+  width:100%;
+}
+
+/* DIVIDER */
+.divider{height:1px;background:var(--border);margin:48px 0}
+
+/* FOOTER */
+.page-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:24px;border-top:1px solid var(--border)}
+.footer-text{font-size:11px;color:var(--subtle);letter-spacing:.4px}
+.ig-follow{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);transition:color .2s;border:1px solid var(--border);border-radius:8px;padding:6px 14px}
+.ig-follow:hover{color:var(--gold);border-color:var(--gold-dim)}
+.ig-follow svg{width:14px;height:14px}
+
+/* LIGHTBOX */
+.lb{display:none;position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.97);align-items:center;justify-content:center;padding:20px}
+.lb.open{display:flex}
+.lb img{max-width:min(840px,92vw);max-height:88vh;object-fit:contain;border-radius:4px}
+.lb-close{position:absolute;top:20px;right:20px;background:none;border:1px solid rgba(255,255,255,.1);border-radius:8px;color:rgba(255,255,255,.45);cursor:pointer;width:36px;height:36px;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.lb-close:hover{color:#fff}
+.lb-close svg{width:13px;height:13px}
+</style>
+</head>
+<body><div style="position:sticky;top:0;z-index:9999;background:#7c2d12;color:#fff;padding:10px 16px;font:14px system-ui;text-align:center">Archived April 2026 — outdated content, kept for reference. <a href="/" style="color:#fff;text-decoration:underline">Go to current homepage</a></div>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" onclick="if(event.target===this)closeLB()">
+  <img id="lb-img" src="" alt=""/>
+  <button class="lb-close" onclick="closeLB()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-l">
+    <a class="nav-back" href="../index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      Home
+    </a>
+    <span class="nav-label">Photography</span>
+  </div>
+  <div class="nav-r">
+    <a class="nav-btn" href="https://instagram.com/_randomcitizen" target="_blank" rel="noopener" title="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>
+    </a>
+    <button class="nav-btn" id="themeBtn" onclick="toggleTheme()" title="Toggle theme">
+      <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-eyebrow">Random Citizen &middot; Visual Archive &middot; Since 2019</div>
+  <h1 class="hero-title">Light &amp;<br><em>Silence</em></h1>
+  <div class="hero-body">
+    <div class="hero-bio">
+      <p>I didn't start with a camera. I started with <strong>a need to remember things</strong> before they disappeared — golden hours over the Padma, fog over Bandarban at dawn, the silhouette of a stranger at a bus stop who looked like he was carrying the weight of a whole city.</p>
+      <p>Since 2019, I've been running <strong>@_randomcitizen</strong> — no studio, no DSLR, no assistant. Just me, whatever phone I had at the time, and the stubborn belief that the best light shows up when you aren't ready for it. I've gone from a Xiaomi Mi 5 to a Redmi Note 10 Pro Max to a Samsung S23+, and the gear changed but the instinct didn't.</p>
+      <p>I've travelled across <strong>almost all of Bangladesh</strong> for these photographs. Chased sunsets in Cox's Bazar, lost myself in the hills of Bandarban, shot the chaos and quiet of Dhaka at 5 AM. Landscapes, rivers, street moments, portraits of people who didn't ask to be photographed but deserved to be seen.</p>
+      <p>This isn't a portfolio. It's a <strong>record of being somewhere and paying attention</strong>.</p>
+    </div>
+    <div>
+      <div class="hero-stats">
+        <div class="stat-box"><span class="stat-n">245</span><span class="stat-l">Posts</span></div>
+        <div class="stat-box"><span class="stat-n">6+</span><span class="stat-l">Years</span></div>
+        <div class="stat-box"><span class="stat-n">1.2K</span><span class="stat-l">Followers</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- GEAR STRIP -->
+<div class="gear-strip">
+  <div class="gear-row">
+    <div class="gear-chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+      Xiaomi Mi 5 &nbsp;&mdash;&nbsp; 2019–2021
+    </div>
+    <div class="gear-chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+      Redmi Note 10 Pro Max &nbsp;&mdash;&nbsp; 2021–2023
+    </div>
+    <div class="gear-chip current">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+      Samsung Galaxy S23+ &nbsp;&mdash;&nbsp; Now
+    </div>
+    <div class="gear-chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+      No DSLR. No mirrorless. No apologies.
+    </div>
+  </div>
+</div>
+
+<!-- INSTAGRAM FEED -->
+<div class="section-wrap">
+  <div class="feed-head">
+    <span class="sec-label">From Instagram</span>
+    <span class="live-badge">
+      <span class="live-dot"></span>
+      Auto-updating from @_randomcitizen
+    </span>
+  </div>
+
+  <div class="behold-wrap">
+    <behold-widget feed-id="ydTUERuf0C82tSP6bYqN"></behold-widget>
+    <script>
+      (() => {
+        const d=document,s=d.createElement("script");s.type="module";
+        s.src="https://w.behold.so/widget.js";d.head.append(s);
+      })();
+    </script>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- FOOTER -->
+  <div class="page-footer">
+    <span class="footer-text">Travel &middot; Sunset &middot; Landscape &middot; Street &middot; Portrait &middot; Bangladesh</span>
+    <a class="ig-follow" href="https://instagram.com/_randomcitizen" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>
+      Follow @_randomcitizen
+    </a>
+  </div>
+</div>
+
+<script>
+let dark = true;
+function toggleTheme(){
+  dark = !dark;
+  document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+  document.getElementById('themeIcon').innerHTML = dark
+    ? '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>'
+    : '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>';
+}
+function closeLB(){document.getElementById('lb').classList.remove('open')}
+document.addEventListener('keydown', e => { if(e.key === 'Escape') closeLB() });
+</script>
+</body>
+</html>
