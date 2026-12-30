@@ -68,9 +68,9 @@ Federated Learning, Privacy-Preserving ML, Medical Image Analysis, Computer Visi
 - [Banking & Finance Profile](/profile/vault/)
 
 ## References (by CV type; public names/titles/office email only)
-- engineering_academic: Dr. A.H.M. Iftekharul Ferdous, Associate Professor, Dept. of EEE, Pabna University of Science and Technology (PUST) (iferdous.eee@pust.ac.bd); Durjoy Mistry, Assistant Professor, University of Asia Pacific (UAP)
+- engineering_academic: Durjoy Mistry, Assistant Professor, University of Asia Pacific (UAP); Dr. A.H.M. Iftekharul Ferdous, Associate Professor, Dept. of EEE, Pabna University of Science and Technology (PUST) (iferdous.eee@pust.ac.bd)
 - research: Durjoy Mistry, Assistant Professor, University of Asia Pacific (UAP); Dr. A.H.M. Iftekharul Ferdous, Associate Professor, Dept. of EEE, PUST (iferdous.eee@pust.ac.bd)
-- bank_professional: Dr. A.H.M. Iftekharul Ferdous, Associate Professor, Dept. of EEE, PUST (iferdous.eee@pust.ac.bd); Durjoy Mistry, Assistant Professor, University of Asia Pacific (UAP)
+- bank_professional: Durjoy Mistry, Assistant Professor, University of Asia Pacific (UAP); Dr. A.H.M. Iftekharul Ferdous, Associate Professor, Dept. of EEE, PUST (iferdous.eee@pust.ac.bd)
 
 ## Links
 - [ORCID](https://orcid.org/0009-0001-6250-5835): 0009-0001-6250-5835 · verified research record (Academic)

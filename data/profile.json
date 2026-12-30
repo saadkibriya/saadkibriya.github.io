@@ -599,15 +599,15 @@
   "references": {
     "engineering_academic": [
       {
+        "name": "Durjoy Mistry",
+        "title": "Assistant Professor, University of Asia Pacific (UAP)",
+        "role": "Research reference"
+      },
+      {
         "name": "Dr. A.H.M. Iftekharul Ferdous",
         "title": "Associate Professor, Dept. of EEE, Pabna University of Science and Technology (PUST)",
         "office_email": "iferdous.eee@pust.ac.bd",
         "role": "Varsity teacher / academic reference"
-      },
-      {
-        "name": "Durjoy Mistry",
-        "title": "Assistant Professor, University of Asia Pacific (UAP)",
-        "role": "Research reference"
       }
     ],
     "research": [
@@ -625,17 +625,17 @@
     ],
     "bank_professional": [
       {
+        "name": "Durjoy Mistry",
+        "title": "Assistant Professor, University of Asia Pacific (UAP)",
+        "role": "Professional reference"
+      },
+      {
         "name": "Dr. A.H.M. Iftekharul Ferdous",
         "title": "Associate Professor, Dept. of EEE, PUST",
         "office_email": "iferdous.eee@pust.ac.bd",
         "role": "Professional reference"
-      },
-      {
-        "name": "Durjoy Mistry",
-        "title": "Assistant Professor, University of Asia Pacific (UAP)",
-        "role": "Professional reference"
       }
     ],
-    "note": "Public: names/titles/office email only. Personal phone/email never publish; contact details on request with permission."
+    "note": "Public: names/titles/office email only. Personal phone/email never publish."
   }
 }
