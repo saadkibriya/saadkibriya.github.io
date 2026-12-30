@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/3ve0rq37ep5_o.css","style"]
+:HL["/_next/static/chunks/0krktawuz9jx8.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"intelligence","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"profile","h":96,"c":"$Q2"}]]
-0:{"b":"lw-8HM7l8--tOFiMyZnH0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dnMTnOiUHlAY_5N2uGgHZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
