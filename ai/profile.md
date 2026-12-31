@@ -87,6 +87,7 @@ Federated Learning, Privacy-Preserving ML, Medical Image Analysis, Computer Visi
 - [Kaggle](https://www.kaggle.com/saadkibriya): saadkibriya (Projects)
 - [Hugging Face](https://huggingface.co/Saad-Kibriya): Saad-Kibriya (Projects)
 - [Facebook](https://facebook.com/saadkibriyaa): saadkibriyaa (Personal)
+- [Instagram](https://www.instagram.com/saadkibriya/): @saadkibriya (Personal)
 - [Instagram · Photography](https://www.instagram.com/_randomcitizen/): @_randomcitizen · photography account (Personal)
 - [Spotify playlist](https://open.spotify.com/playlist/1sx7Tz2FahlqJsQ9lOUuZa): you ain't me, i ain't you* · 246 items · by saad kibriya (Personal)
 - [Writing · The Inheritance](https://saadkibriya.github.io/writing/story-inheritance.html): Horror short story · English · 4 chapters (Personal)

@@ -100,6 +100,11 @@
         "note": "saadkibriyaa"
       },
       {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/saadkibriya/",
+        "note": "@saadkibriya"
+      },
+      {
         "label": "Instagram · Photography",
         "url": "https://www.instagram.com/_randomcitizen/",
         "note": "@_randomcitizen · photography account"
@@ -568,7 +573,9 @@
     "photography": {
       "account": "@_randomcitizen",
       "url": "https://www.instagram.com/_randomcitizen/",
-      "note": "Photography account; curated photos on homepage"
+      "note": "Photography by @saadkibriya; curated photos via @_randomcitizen on homepage",
+      "instagram": "@saadkibriya",
+      "instagram_url": "https://www.instagram.com/saadkibriya/"
     },
     "music": {
       "spotify_playlist": "https://open.spotify.com/playlist/1sx7Tz2FahlqJsQ9lOUuZa",
