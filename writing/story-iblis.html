@@ -219,37 +219,41 @@ body.fs-lg .prose{font-size:22px;line-height:2.1}
 </button>
 
 <script>
-/* THEME */
-let dark = true;
-function toggleTheme() {
-  dark = !dark;
-  document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
-  document.getElementById('themeIcon').innerHTML = dark
-    ? '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>'
-    : '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>';
-}
-
-/* FONT SIZE */
-const fontStates = [
-  { cls: '',       label: 'Aa' },
-  { cls: 'fs-sm',  label: 'A-' },
-  { cls: 'fs-lg',  label: 'A+' },
-];
-let fontIdx = 0;
-function cycleFont() {
-  document.body.classList.remove(fontStates[fontIdx].cls);
-  fontIdx = (fontIdx + 1) % fontStates.length;
-  if (fontStates[fontIdx].cls) document.body.classList.add(fontStates[fontIdx].cls);
-  document.getElementById('fontLabel').textContent = fontStates[fontIdx].label;
-}
-
-/* SCROLL */
-window.addEventListener('scroll', () => {
-  const d = document.documentElement;
-  const pct = (d.scrollTop / (d.scrollHeight - d.clientHeight)) * 100;
-  document.getElementById('pf').style.width = pct + '%';
-  document.getElementById('stBtn').classList.toggle('show', d.scrollTop > 500);
-});
+(function(){
+  var root=document.documentElement;
+  var saved=null;
+  try{saved=localStorage.getItem('story-theme');}catch(e){}
+  if(saved==='light'||saved==='dark') root.setAttribute('data-theme',saved);
+  function icon(){
+    var el=document.getElementById('themeIcon'); if(!el) return;
+    el.innerHTML=root.getAttribute('data-theme')==='dark'
+      ? '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>'
+      : '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>';
+    var btn=document.getElementById('themeBtn');
+    if(btn) btn.setAttribute('aria-pressed', root.getAttribute('data-theme')==='light' ? 'true' : 'false');
+  }
+  window.toggleTheme=function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('story-theme',next);}catch(e){}
+    icon();
+  };
+  var states=[{cls:'',label:'Aa'},{cls:'fs-sm',label:'A-'},{cls:'fs-lg',label:'A+'}], idx=0;
+  window.cycleFont=function(){
+    if(states[idx].cls) document.body.classList.remove(states[idx].cls);
+    idx=(idx+1)%states.length;
+    if(states[idx].cls) document.body.classList.add(states[idx].cls);
+    var l=document.getElementById('fontLabel'); if(l) l.textContent=states[idx].label;
+  };
+  function onScroll(){
+    var d=root, pf=document.getElementById('pf'), st=document.getElementById('stBtn');
+    var max=d.scrollHeight-d.clientHeight;
+    if(pf) pf.style.width=(max>0?(d.scrollTop/max)*100:0)+'%';
+    if(st) st.classList.toggle('show', d.scrollTop>500);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  icon(); onScroll();
+})();
 </script>
 </body>
 </html>

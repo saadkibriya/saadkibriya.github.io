@@ -242,4 +242,52 @@ body.fs-lg .prose{font-size:24px;line-height:1.95}
     <p>He didn't pack. He simply burst out of the bungalow and ran. The village square was empty, bathed in the harsh light. For a moment, he thought he might make it. He sprinted, his feet pounding on the dusty road leading out of the village.</p>
     <p>Then, out of the corner of his eye, he saw it.</p>
     <p>The shadow of the guesthouse flagpole stretching like black tar and slithering onto the road. Then the shadow of a banyan tree flowing after him like a river of ink.</p>
-    <p>He ran faster, his lungs burning. He glanced behind him and a scream died in his throat. It was a stampede. Every shadow in Nijhumdanga was chasing him. The shadows of houses, of fences, of rocks, even the tiny, flickering shadows of leaves on the trees — all had abandoned their sources and were converging into a single, monstrous, silent wave of d
+    <p>He ran faster, his lungs burning. He glanced behind him and a scream died in his throat. It was a stampede. Every shadow in Nijhumdanga was chasing him. The shadows of houses, of fences, of rocks, even the tiny, flickering shadows of leaves on the trees — all had abandoned their sources and were converging into a single, monstrous, silent wave of d</p>
+  </div>
+  <div class="end-section">
+    <div class="end-title">The Inheritance</div>
+    <a class="back-btn" href="/#writing">Back to Writing</a>
+  </div>
+</div>
+<button class="scroll-top" id="stBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</button>
+<script>
+(function(){
+  var root=document.documentElement;
+  var saved=null;
+  try{saved=localStorage.getItem('story-theme');}catch(e){}
+  if(saved==='light'||saved==='dark') root.setAttribute('data-theme',saved);
+  function icon(){
+    var el=document.getElementById('themeIcon'); if(!el) return;
+    el.innerHTML=root.getAttribute('data-theme')==='dark'
+      ? '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>'
+      : '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>';
+    var btn=document.getElementById('themeBtn');
+    if(btn) btn.setAttribute('aria-pressed', root.getAttribute('data-theme')==='light' ? 'true' : 'false');
+  }
+  window.toggleTheme=function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('story-theme',next);}catch(e){}
+    icon();
+  };
+  var states=[{cls:'',label:'Aa'},{cls:'fs-sm',label:'A-'},{cls:'fs-lg',label:'A+'}], idx=0;
+  window.cycleFont=function(){
+    if(states[idx].cls) document.body.classList.remove(states[idx].cls);
+    idx=(idx+1)%states.length;
+    if(states[idx].cls) document.body.classList.add(states[idx].cls);
+    var l=document.getElementById('fontLabel'); if(l) l.textContent=states[idx].label;
+  };
+  function onScroll(){
+    var d=root, pf=document.getElementById('pf'), st=document.getElementById('stBtn');
+    var max=d.scrollHeight-d.clientHeight;
+    if(pf) pf.style.width=(max>0?(d.scrollTop/max)*100:0)+'%';
+    if(st) st.classList.toggle('show', d.scrollTop>500);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  icon(); onScroll();
+})();
+</script>
+</body>
+</html>
